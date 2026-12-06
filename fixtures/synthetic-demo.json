@@ -1,0 +1,428 @@
+{
+  "diagnostics": {
+    "captured_count": 13,
+    "dropped_count": 0,
+    "normalization": {
+      "packets": [
+        {
+          "timestamp_ms": 1700000000000,
+          "xid": 1001,
+          "message_type": "Discover",
+          "client_mac": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "ciaddr": "0.0.0.0",
+          "yiaddr": "0.0.0.0",
+          "server_id": null,
+          "lease_time": null,
+          "source_ip": "0.0.0.0",
+          "destination_ip": "255.255.255.255",
+          "requested_ip": null,
+          "renewal_time": null,
+          "rebinding_time": null
+        },
+        {
+          "timestamp_ms": 1700000003005,
+          "xid": 1001,
+          "message_type": "Offer",
+          "client_mac": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "ciaddr": "0.0.0.0",
+          "yiaddr": "192.0.2.10",
+          "server_id": "192.0.2.1",
+          "lease_time": 120,
+          "source_ip": "192.0.2.1",
+          "destination_ip": "255.255.255.255",
+          "requested_ip": null,
+          "renewal_time": 60,
+          "rebinding_time": 105,
+          "subnet_mask": "255.255.255.0",
+          "routers": [
+            "192.0.2.1"
+          ],
+          "dns_servers": [
+            "192.0.2.53"
+          ]
+        },
+        {
+          "timestamp_ms": 1700000005123,
+          "xid": 1001,
+          "message_type": "Request",
+          "client_mac": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "ciaddr": "0.0.0.0",
+          "yiaddr": "0.0.0.0",
+          "server_id": "192.0.2.1",
+          "lease_time": null,
+          "source_ip": "0.0.0.0",
+          "destination_ip": "255.255.255.255",
+          "requested_ip": "192.0.2.10",
+          "renewal_time": null,
+          "rebinding_time": null
+        },
+        {
+          "timestamp_ms": 1700000005124,
+          "xid": 1001,
+          "message_type": "Ack",
+          "client_mac": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "ciaddr": "0.0.0.0",
+          "yiaddr": "192.0.2.10",
+          "server_id": "192.0.2.1",
+          "lease_time": 120,
+          "source_ip": "192.0.2.1",
+          "destination_ip": "255.255.255.255",
+          "requested_ip": null,
+          "renewal_time": 60,
+          "rebinding_time": 105,
+          "subnet_mask": "255.255.255.0",
+          "routers": [
+            "192.0.2.1"
+          ],
+          "dns_servers": [
+            "192.0.2.53"
+          ]
+        },
+        {
+          "timestamp_ms": 1700000012000,
+          "xid": 1002,
+          "message_type": "Discover",
+          "client_mac": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "ciaddr": "0.0.0.0",
+          "yiaddr": "0.0.0.0",
+          "server_id": null,
+          "lease_time": null,
+          "source_ip": "0.0.0.0",
+          "destination_ip": "255.255.255.255",
+          "requested_ip": null,
+          "renewal_time": null,
+          "rebinding_time": null
+        },
+        {
+          "timestamp_ms": 1700000012100,
+          "xid": 1002,
+          "message_type": "Offer",
+          "client_mac": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "ciaddr": "0.0.0.0",
+          "yiaddr": "192.0.2.10",
+          "server_id": "192.0.2.1",
+          "lease_time": 120,
+          "source_ip": "192.0.2.1",
+          "destination_ip": "255.255.255.255",
+          "requested_ip": null,
+          "renewal_time": 60,
+          "rebinding_time": 105,
+          "subnet_mask": "255.255.255.0",
+          "routers": [
+            "192.0.2.1"
+          ],
+          "dns_servers": [
+            "192.0.2.53"
+          ]
+        },
+        {
+          "timestamp_ms": 1700000012200,
+          "xid": 1002,
+          "message_type": "Request",
+          "client_mac": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "ciaddr": "0.0.0.0",
+          "yiaddr": "0.0.0.0",
+          "server_id": "192.0.2.1",
+          "lease_time": null,
+          "source_ip": "0.0.0.0",
+          "destination_ip": "255.255.255.255",
+          "requested_ip": "192.0.2.10",
+          "renewal_time": null,
+          "rebinding_time": null
+        },
+        {
+          "timestamp_ms": 1700000012201,
+          "xid": 1002,
+          "message_type": "Ack",
+          "client_mac": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "ciaddr": "0.0.0.0",
+          "yiaddr": "192.0.2.10",
+          "server_id": "192.0.2.1",
+          "lease_time": 120,
+          "source_ip": "192.0.2.1",
+          "destination_ip": "255.255.255.255",
+          "requested_ip": null,
+          "renewal_time": 60,
+          "rebinding_time": 105,
+          "subnet_mask": "255.255.255.0",
+          "routers": [
+            "192.0.2.1"
+          ],
+          "dns_servers": [
+            "192.0.2.53"
+          ]
+        },
+        {
+          "timestamp_ms": 1700000018000,
+          "xid": 1003,
+          "message_type": "Discover",
+          "client_mac": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "ciaddr": "0.0.0.0",
+          "yiaddr": "0.0.0.0",
+          "server_id": null,
+          "lease_time": null,
+          "source_ip": "0.0.0.0",
+          "destination_ip": "255.255.255.255",
+          "requested_ip": null,
+          "renewal_time": null,
+          "rebinding_time": null,
+          "giaddr": "198.51.100.1",
+          "hops": 1,
+          "relay_agent_option": true,
+          "vlans": [
+            20
+          ]
+        },
+        {
+          "timestamp_ms": 1700000018050,
+          "xid": 1003,
+          "message_type": "Offer",
+          "client_mac": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "ciaddr": "0.0.0.0",
+          "yiaddr": "192.0.2.10",
+          "server_id": "192.0.2.1",
+          "lease_time": 120,
+          "source_ip": "192.0.2.1",
+          "destination_ip": "255.255.255.255",
+          "requested_ip": null,
+          "renewal_time": 60,
+          "rebinding_time": 105,
+          "subnet_mask": "255.255.255.0",
+          "routers": [
+            "192.0.2.1"
+          ],
+          "dns_servers": [
+            "192.0.2.53"
+          ],
+          "giaddr": "198.51.100.1",
+          "hops": 1,
+          "relay_agent_option": true,
+          "vlans": [
+            20
+          ]
+        },
+        {
+          "timestamp_ms": 1700000018100,
+          "xid": 1003,
+          "message_type": "Request",
+          "client_mac": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "ciaddr": "0.0.0.0",
+          "yiaddr": "0.0.0.0",
+          "server_id": "192.0.2.1",
+          "lease_time": null,
+          "source_ip": "0.0.0.0",
+          "destination_ip": "255.255.255.255",
+          "requested_ip": "192.0.2.10",
+          "renewal_time": null,
+          "rebinding_time": null,
+          "giaddr": "198.51.100.1",
+          "hops": 1,
+          "relay_agent_option": true,
+          "vlans": [
+            20
+          ]
+        },
+        {
+          "timestamp_ms": 1700000018101,
+          "xid": 1003,
+          "message_type": "Ack",
+          "client_mac": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "ciaddr": "0.0.0.0",
+          "yiaddr": "192.0.2.10",
+          "server_id": "192.0.2.1",
+          "lease_time": 120,
+          "source_ip": "192.0.2.1",
+          "destination_ip": "255.255.255.255",
+          "requested_ip": null,
+          "renewal_time": 60,
+          "rebinding_time": 105,
+          "subnet_mask": "255.255.255.0",
+          "routers": [
+            "192.0.2.1"
+          ],
+          "dns_servers": [
+            "192.0.2.53"
+          ],
+          "giaddr": "198.51.100.1",
+          "hops": 1,
+          "relay_agent_option": true,
+          "vlans": [
+            20
+          ]
+        },
+        {
+          "timestamp_ms": 1700000060000,
+          "xid": 1004,
+          "message_type": "Release",
+          "client_mac": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "ciaddr": "192.0.2.10",
+          "yiaddr": "0.0.0.0",
+          "server_id": "192.0.2.1",
+          "lease_time": null,
+          "source_ip": "192.0.2.10",
+          "destination_ip": "192.0.2.1",
+          "requested_ip": null,
+          "renewal_time": null,
+          "rebinding_time": null
+        }
+      ],
+      "errors": [],
+      "total_packets": 13,
+      "normalized_count": 13,
+      "rejected_count": 0
+    },
+    "arp_observations": [
+      {
+        "timestamp_ms": 1700000000001,
+        "operation": 1,
+        "sender_ip": "192.0.2.1",
+        "sender_mac": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          254
+        ],
+        "target_ip": "192.0.2.10",
+        "vlans": []
+      },
+      {
+        "timestamp_ms": 1700000001022,
+        "operation": 1,
+        "sender_ip": "192.0.2.1",
+        "sender_mac": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          254
+        ],
+        "target_ip": "192.0.2.10",
+        "vlans": []
+      },
+      {
+        "timestamp_ms": 1700000002050,
+        "operation": 1,
+        "sender_ip": "192.0.2.1",
+        "sender_mac": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          254
+        ],
+        "target_ip": "192.0.2.10",
+        "vlans": []
+      },
+      {
+        "timestamp_ms": 1700000015000,
+        "operation": 2,
+        "sender_ip": "192.0.2.10",
+        "sender_mac": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          9
+        ],
+        "target_ip": "192.0.2.1",
+        "vlans": []
+      }
+    ]
+  }
+}
