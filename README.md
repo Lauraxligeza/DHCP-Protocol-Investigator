@@ -154,7 +154,7 @@ The investigator therefore examines relay addresses (`giaddr`), observed VLAN ta
 
 It also extracts configuration evidence from ACK messages, including subnet masks, router addresses and DNS servers.
 
-![Relay and options](docs/images/relay-and-options.png)
+![Relay and options](docs/images/replay-and-options.png)
 
 *Synthetic relay observations and ACK-derived configuration evidence.*
 
