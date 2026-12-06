@@ -105,7 +105,7 @@ I wanted to explore how Python and Rust could work together in a networking appl
 
 Python is responsible for packet capture, normalization and laboratory management. The Rust engine processes normalized observations, groups packets by transaction identifiers and client MAC addresses, and generates structured transaction reports.
 
-![Transaction explorer](docs/images/transaction-explorer.png)
+![Transaction explorer](docs/images/transaction-analysis.png)
 
 *Exploring grouped DHCP transactions and their observed outcomes using synthetic data.*
 
@@ -119,7 +119,7 @@ I also wanted to investigate what could be established about IP address allocati
 
 By analysing ACK messages, lease durations, client identifiers and subsequent Release observations, it is possible to infer lease windows and identify potentially conflicting address allocations.
 
-![Lease windows](docs/images/lease-windows.png)
+![Lease windows](docs/images/lease-conflict.png)
 
 *Lease windows inferred from synthetic DHCP observations.*
 
@@ -131,7 +131,7 @@ Another question I wanted to investigate was whether combining DHCP and ARP obse
 
 For example, what if an ARP sender claims an IP address that appears to be associated with another client's DHCP lease?
 
-![Diagnostic findings](docs/images/findings-view.png)
+![Diagnostic findings](docs/images/findings_view.png)
 
 *Synthetic demonstration of overlapping lease windows and an ARP lease mismatch.*
 
